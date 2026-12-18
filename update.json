@@ -1,6 +1,6 @@
 {
-  "version": "2.1.9",
-  "build": 39,
-  "url": "https://github.com/Sideb0t/kinobox-updates/releases/download/v2.1.9/KinoBox-2.1.9.ipa",
-  "notes": "Банер оновлення тепер прилітає: перевірка при запуску і при кожному поверненні на передній план. Кілька активних джерел одночасно, кнопка «Скопіювати лог» у помилках. Оновлення через LiveContainer поверх, дані зберігаються."
+  "version": "2.2.0",
+  "build": 40,
+  "url": "https://github.com/Sideb0t/kinobox-updates/releases/download/v2.2.0/KinoBox-2.2.0.ipa",
+  "notes": "Пошук на сайтах без форми (JS-пошук, як uafix): скан зовнішніх скриптів на search-ендпоінти, ширші патерни CMS, діагностика search-diag і poster-diag у логу. Постери з будь-якого атрибута картки. Оновлення через LiveContainer поверх, дані зберігаються."
 }
