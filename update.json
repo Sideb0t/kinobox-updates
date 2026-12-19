@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "build": 40,
-  "url": "https://github.com/Sideb0t/kinobox-updates/releases/download/v2.2.0/KinoBox-2.2.0.ipa",
-  "notes": "Пошук на сайтах без форми (JS-пошук, як uafix): скан зовнішніх скриптів на search-ендпоінти, ширші патерни CMS, діагностика search-diag і poster-diag у логу. Постери з будь-якого атрибута картки. Оновлення через LiveContainer поверх, дані зберігаються."
+  "version": "2.2.1",
+  "build": 41,
+  "url": "https://github.com/Sideb0t/kinobox-updates/releases/download/v2.2.1/KinoBox-2.2.1.ipa",
+  "notes": "Банер оновлення тепер прилітає сам: перевірка кожні 60 секунд, поки застосунок відкритий, при запуску і перемиканні вкладки. Оновлення через LiveContainer поверх, дані і джерела зберігаються."
 }
